@@ -64,7 +64,7 @@ En Netlify, abre **Deploys** del sitio y usa el área **Deploy manually** para a
 
 ## 🔗 Vista en vivo / Live site
 
-URL pendiente de definir: **https://NOMBRE-DEL-SITIO.netlify.app**
+URL pendiente de definir: **https://ivan-villamarin-dev.netlify.app**
 
 Cuando se defina el nombre del sitio, realiza una única sustitución global de `https://NOMBRE-DEL-SITIO.netlify.app` por la URL real en las páginas HTML y este README. Los bloques de metadatos están marcados `TODO-URL`.
 
@@ -107,7 +107,7 @@ In the site's **Deploys** page, use **Deploy manually** to drag and drop the pub
 
 ### 🔗 Live site
 
-URL pending: **https://ivan-villamarin-dev.netlify.app.**
+URL pending: **https://ivan-villamarin-dev.netlify.app**
 
 Once the site name is known, perform one global replacement of `https://NOMBRE-DEL-SITIO.netlify.app` with the real URL in both HTML pages and this README. The metadata blocks are marked `TODO-URL`.
 
