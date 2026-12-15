@@ -107,7 +107,7 @@ In the site's **Deploys** page, use **Deploy manually** to drag and drop the pub
 
 ### 🔗 Live site
 
-URL pending: **https://NOMBRE-DEL-SITIO.netlify.app**
+URL pending: **https://ivan-villamarin-dev.netlify.app.**
 
 Once the site name is known, perform one global replacement of `https://NOMBRE-DEL-SITIO.netlify.app` with the real URL in both HTML pages and this README. The metadata blocks are marked `TODO-URL`.
 
